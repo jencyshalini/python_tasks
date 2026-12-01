@@ -24,7 +24,7 @@ class Contract_emp(Employee):
   def calculate_salary(self):
     working_hours=int(input("Enter the working hours:"))
     hourly_rate=int(input("Enter the hourly rate:"))
-    total_sal=working_hours*hourly_rate*30
+    total_sal=working_hours*hourly_rate
     super().display()
     print("Total Salary:",total_sal)
 
